@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@fontsource/literata": "^5.3.1",
+    "@fontsource/literata": "^6.0.1",
     "@headlessui/react": "^2.2.10",
     "@heroicons/react": "^2.2.0",
     "@resvg/resvg-js": "^2.6.2",
