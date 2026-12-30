@@ -39,6 +39,6 @@
     "pagefind": "^1.6.0",
     "satori": "^0.67.1",
     "tailwindcss": "^4.3.3",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
